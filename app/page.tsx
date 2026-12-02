@@ -146,3 +146,4 @@ export default function Home() {
     </main>
   );
 }
+// Homepage updated for SDLC Lab
