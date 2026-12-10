@@ -1,4 +1,4 @@
-"use client"; Student Portal - BCA Semester 1
+"use client";
 
 import { useState, type FormEvent } from "react";
 
