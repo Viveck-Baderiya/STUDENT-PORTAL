@@ -62,7 +62,7 @@ export default function Home() {
       <section className="hero">
         <div className="hero-copy">
           <span className="eyebrow">YOUR LEARNING JOURNEY STARTS HERE</span>
-          <h1>Learn today.<br /><span>Build your future.</span></h1>
+          <h1>Welcome to Jain University Studnet Portal<br /><span>Build your future.</span></h1>
           <p>Access your courses, track your learning progress and take the next step towards your goals.</p>
           <a className="primary-link" href="#courses">Explore courses <span>→</span></a>
           <div className="hero-stats">
